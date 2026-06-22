@@ -1,0 +1,1 @@
+{"root":["./src/App.tsx","./src/main.tsx","./src/components/AIPanel.tsx","./src/components/Editor.tsx","./src/components/OutputPanel.tsx","./src/components/Sidebar.tsx","./src/data/lessons.ts","./src/hooks/useAITutor.ts","./src/hooks/usePyodide.ts"],"version":"5.9.3"}
